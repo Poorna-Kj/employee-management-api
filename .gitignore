@@ -1,0 +1,33 @@
+# Virtual Environment
+venv/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Pytest
+.pytest_cache/
+
+# Alembic cache
+alembic/__pycache__/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
